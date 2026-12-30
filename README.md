@@ -157,7 +157,6 @@ The repo also ships pywal's collection of ready-made color schemes in [`colorsch
 - [ ] Port more of pywal's backends
 - [ ] Apply named themes via `--theme`
 - [ ] Wallpaper setters for Xfce and macOS
-- [ ] Narrow the color gap with pywal's `wal` backend
 - [ ] Test on Windows and macOS, and publish prebuilt executables
 
 ## Acknowledgements
