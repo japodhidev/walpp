@@ -151,7 +151,6 @@ The repo also ships pywal's collection of ready-made color schemes in [`colorsch
 - **Two backends** (`wal`, `haishoku`) versus pywal's larger set.
 - **`--theme <name>`** currently lists available themes. Applying a named theme is not wired up yet.
 - **`-q`** (quiet mode) is not fully implemented yet.
-- **Colors are not identical to pywal's.** The `wal` backend is a close but imperfect match, with a measured color delta of about 3.5 in earlier testing.
 
 ## Roadmap
 
